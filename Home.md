@@ -1,0 +1,1 @@
+![](https://github.com/Sefiraat/Simple-Storage/blob/master/Images/logo/logo_large.png?raw=true)
